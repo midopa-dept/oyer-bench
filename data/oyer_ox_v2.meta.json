@@ -1,0 +1,153 @@
+{
+  "all": {
+    "category": {
+      "application_exclusion": 28,
+      "doctrine": 120,
+      "duty": 36,
+      "duty_discretion": 620,
+      "duty_prohibition": 36,
+      "effect_direction": 56,
+      "interpretation": 64,
+      "period_number": 152,
+      "permission": 332,
+      "possibility": 488,
+      "presumption_deeming": 68,
+      "qualification": 24,
+      "scope": 16,
+      "validity": 16,
+      "구성": 8,
+      "성립": 16,
+      "소멸": 16,
+      "위반": 4,
+      "인정": 4,
+      "저촉": 4,
+      "적용": 36,
+      "진행": 4,
+      "포함": 28,
+      "해당": 84,
+      "허용": 20
+    },
+    "gold": {
+      "O": 1140,
+      "X": 1140
+    },
+    "n": 2280,
+    "normalized_baseline": 0.5,
+    "source": {
+      "law.go.kr/detc": 103,
+      "law.go.kr/law": 1071,
+      "law.go.kr/prec": 79,
+      "legacy/base/law": 200,
+      "legacy/base/prec": 37,
+      "legacy/cc_bulk": 16,
+      "legacy/extra/law": 9,
+      "legacy/legalize-kr-prec": 592,
+      "legacy/sc_bulk": 173
+    },
+    "surface_phrase_baseline": 0.5
+  },
+  "attribution": "국가법령정보센터 · 대법원 · 헌법재판소 · legalize-kr (MIT)",
+  "law_as_of": "2026-12-29",
+  "license_class": "CC-BY-4.0",
+  "n": 2280,
+  "openrail_overlap": 0,
+  "precedent": {
+    "category": {
+      "doctrine": 120,
+      "duty": 36,
+      "effect_direction": 12,
+      "interpretation": 64,
+      "possibility": 488,
+      "qualification": 24,
+      "scope": 16,
+      "validity": 16,
+      "구성": 8,
+      "성립": 16,
+      "소멸": 16,
+      "위반": 4,
+      "인정": 4,
+      "저촉": 4,
+      "적용": 36,
+      "진행": 4,
+      "포함": 28,
+      "해당": 84,
+      "허용": 20
+    },
+    "court": {
+      "대법원": 881,
+      "헌법재판소": 119
+    },
+    "field": {
+      "민사": 314,
+      "상사": 106,
+      "특허": 26,
+      "행정": 228,
+      "헌법": 119,
+      "형사": 207
+    },
+    "gold": {
+      "O": 500,
+      "X": 500
+    },
+    "n": 1000,
+    "normalized_baseline": 0.5,
+    "source": {
+      "law.go.kr/detc": 103,
+      "law.go.kr/prec": 79,
+      "legacy/base/prec": 37,
+      "legacy/cc_bulk": 16,
+      "legacy/legalize-kr-prec": 592,
+      "legacy/sc_bulk": 173
+    },
+    "surface_phrase_baseline": 0.5
+  },
+  "sha256": "ebf31a37722c38fd60ef492fa237a3ea9baa3e88c9a33af4622758ae4d0ae657",
+  "statute": {
+    "category": {
+      "application_exclusion": 28,
+      "duty_discretion": 620,
+      "duty_prohibition": 36,
+      "effect_direction": 44,
+      "period_number": 152,
+      "permission": 332,
+      "presumption_deeming": 68
+    },
+    "gold": {
+      "O": 640,
+      "X": 640
+    },
+    "law": {
+      "개인정보 보호법": 71,
+      "국가배상법": 8,
+      "근로기준법": 47,
+      "대한민국헌법": 59,
+      "민법": 123,
+      "민사소송법": 122,
+      "민사집행법": 122,
+      "부동산등기법": 52,
+      "상가건물 임대차보호법": 15,
+      "상법": 123,
+      "수표법": 25,
+      "어음법": 34,
+      "주택임대차보호법": 14,
+      "질서위반행위규제법": 23,
+      "채무자 회생 및 파산에 관한 법률": 123,
+      "행정기본법": 14,
+      "행정소송법": 10,
+      "행정심판법": 36,
+      "행정절차법": 55,
+      "헌법재판소법": 47,
+      "형법": 34,
+      "형사소송법": 123
+    },
+    "n": 1280,
+    "normalized_baseline": 0.5,
+    "source": {
+      "law.go.kr/law": 1071,
+      "legacy/base/law": 200,
+      "legacy/extra/law": 9
+    },
+    "surface_phrase_baseline": 0.5
+  },
+  "version": "2.0.1"
+}

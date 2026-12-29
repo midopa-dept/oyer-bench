@@ -1,0 +1,852 @@
+{
+ "verified_on": "2026-12-29",
+ "license": "KOGL Type-1 (공공누리 제1유형: 출처표시)",
+ "license_url": "https://www.kogl.or.kr/info/licenseType1.do",
+ "total_items": 2469,
+ "files": {
+  "bar_kogl_train_dev.jsonl": {
+   "sha256": "d18a1438f054ab14e657cdd673e217255b6121802881daa2d803f4d1a2aadd54",
+   "items": 1637,
+   "counts": [
+    {
+     "exam": "변호사시험",
+     "round": 1,
+     "year": 2012,
+     "subject": "공법",
+     "split": "train_dev",
+     "items": 40
+    },
+    {
+     "exam": "변호사시험",
+     "round": 1,
+     "year": 2012,
+     "subject": "민사법",
+     "split": "train_dev",
+     "items": 65
+    },
+    {
+     "exam": "변호사시험",
+     "round": 1,
+     "year": 2012,
+     "subject": "형사법",
+     "split": "train_dev",
+     "items": 39
+    },
+    {
+     "exam": "변호사시험",
+     "round": 2,
+     "year": 2013,
+     "subject": "공법",
+     "split": "train_dev",
+     "items": 40
+    },
+    {
+     "exam": "변호사시험",
+     "round": 2,
+     "year": 2013,
+     "subject": "민사법",
+     "split": "train_dev",
+     "items": 70
+    },
+    {
+     "exam": "변호사시험",
+     "round": 2,
+     "year": 2013,
+     "subject": "형사법",
+     "split": "train_dev",
+     "items": 40
+    },
+    {
+     "exam": "변호사시험",
+     "round": 3,
+     "year": 2014,
+     "subject": "공법",
+     "split": "train_dev",
+     "items": 40
+    },
+    {
+     "exam": "변호사시험",
+     "round": 3,
+     "year": 2014,
+     "subject": "민사법",
+     "split": "train_dev",
+     "items": 70
+    },
+    {
+     "exam": "변호사시험",
+     "round": 3,
+     "year": 2014,
+     "subject": "형사법",
+     "split": "train_dev",
+     "items": 40
+    },
+    {
+     "exam": "변호사시험",
+     "round": 4,
+     "year": 2015,
+     "subject": "공법",
+     "split": "train_dev",
+     "items": 39
+    },
+    {
+     "exam": "변호사시험",
+     "round": 4,
+     "year": 2015,
+     "subject": "민사법",
+     "split": "train_dev",
+     "items": 70
+    },
+    {
+     "exam": "변호사시험",
+     "round": 4,
+     "year": 2015,
+     "subject": "형사법",
+     "split": "train_dev",
+     "items": 40
+    },
+    {
+     "exam": "변호사시험",
+     "round": 5,
+     "year": 2016,
+     "subject": "공법",
+     "split": "train_dev",
+     "items": 40
+    },
+    {
+     "exam": "변호사시험",
+     "round": 5,
+     "year": 2016,
+     "subject": "민사법",
+     "split": "train_dev",
+     "items": 70
+    },
+    {
+     "exam": "변호사시험",
+     "round": 5,
+     "year": 2016,
+     "subject": "형사법",
+     "split": "train_dev",
+     "items": 40
+    },
+    {
+     "exam": "변호사시험",
+     "round": 6,
+     "year": 2017,
+     "subject": "공법",
+     "split": "train_dev",
+     "items": 35
+    },
+    {
+     "exam": "변호사시험",
+     "round": 6,
+     "year": 2017,
+     "subject": "민사법",
+     "split": "train_dev",
+     "items": 70
+    },
+    {
+     "exam": "변호사시험",
+     "round": 6,
+     "year": 2017,
+     "subject": "형사법",
+     "split": "train_dev",
+     "items": 40
+    },
+    {
+     "exam": "변호사시험",
+     "round": 7,
+     "year": 2018,
+     "subject": "공법",
+     "split": "train_dev",
+     "items": 40
+    },
+    {
+     "exam": "변호사시험",
+     "round": 7,
+     "year": 2018,
+     "subject": "민사법",
+     "split": "train_dev",
+     "items": 70
+    },
+    {
+     "exam": "변호사시험",
+     "round": 7,
+     "year": 2018,
+     "subject": "형사법",
+     "split": "train_dev",
+     "items": 40
+    },
+    {
+     "exam": "변호사시험",
+     "round": 8,
+     "year": 2019,
+     "subject": "공법",
+     "split": "train_dev",
+     "items": 40
+    },
+    {
+     "exam": "변호사시험",
+     "round": 8,
+     "year": 2019,
+     "subject": "민사법",
+     "split": "train_dev",
+     "items": 70
+    },
+    {
+     "exam": "변호사시험",
+     "round": 8,
+     "year": 2019,
+     "subject": "형사법",
+     "split": "train_dev",
+     "items": 40
+    },
+    {
+     "exam": "변호사시험",
+     "round": 9,
+     "year": 2020,
+     "subject": "공법",
+     "split": "train_dev",
+     "items": 40
+    },
+    {
+     "exam": "변호사시험",
+     "round": 9,
+     "year": 2020,
+     "subject": "민사법",
+     "split": "train_dev",
+     "items": 70
+    },
+    {
+     "exam": "변호사시험",
+     "round": 9,
+     "year": 2020,
+     "subject": "형사법",
+     "split": "train_dev",
+     "items": 39
+    },
+    {
+     "exam": "변호사시험",
+     "round": 10,
+     "year": 2021,
+     "subject": "공법",
+     "split": "train_dev",
+     "items": 40
+    },
+    {
+     "exam": "변호사시험",
+     "round": 10,
+     "year": 2021,
+     "subject": "민사법",
+     "split": "train_dev",
+     "items": 70
+    },
+    {
+     "exam": "변호사시험",
+     "round": 10,
+     "year": 2021,
+     "subject": "형사법",
+     "split": "train_dev",
+     "items": 40
+    },
+    {
+     "exam": "변호사시험",
+     "round": 15,
+     "year": 2026,
+     "subject": "공법",
+     "split": "train_dev",
+     "items": 40
+    },
+    {
+     "exam": "변호사시험",
+     "round": 15,
+     "year": 2026,
+     "subject": "민사법",
+     "split": "train_dev",
+     "items": 70
+    },
+    {
+     "exam": "변호사시험",
+     "round": 15,
+     "year": 2026,
+     "subject": "형사법",
+     "split": "train_dev",
+     "items": 40
+    }
+   ]
+  },
+  "bar_kogl_blind_test.jsonl": {
+   "sha256": "60482805e72b339d1f88f309943c69556bd45245615aff7affb3018bc6c63265",
+   "items": 150,
+   "counts": [
+    {
+     "exam": "변호사시험",
+     "round": 14,
+     "year": 2025,
+     "subject": "공법",
+     "split": "blind_test",
+     "items": 40
+    },
+    {
+     "exam": "변호사시험",
+     "round": 14,
+     "year": 2025,
+     "subject": "민사법",
+     "split": "blind_test",
+     "items": 70
+    },
+    {
+     "exam": "변호사시험",
+     "round": 14,
+     "year": 2025,
+     "subject": "형사법",
+     "split": "blind_test",
+     "items": 40
+    }
+   ]
+  },
+  "qnet_kogl_exams_v1.jsonl": {
+   "sha256": "b64ef0bde9b459c6f2594863360153c6862bad222a88002c7aad4ddabfc2dc19",
+   "items": 682,
+   "counts": [
+    {
+     "exam": "공인노무사",
+     "round": 33,
+     "year": 2024,
+     "subject": "노동법(1)",
+     "split": "unassigned",
+     "items": 40
+    },
+    {
+     "exam": "공인노무사",
+     "round": 33,
+     "year": 2024,
+     "subject": "노동법(2)",
+     "split": "unassigned",
+     "items": 39
+    },
+    {
+     "exam": "공인노무사",
+     "round": 33,
+     "year": 2024,
+     "subject": "민법",
+     "split": "unassigned",
+     "items": 40
+    },
+    {
+     "exam": "공인노무사",
+     "round": 33,
+     "year": 2024,
+     "subject": "사회보험법",
+     "split": "unassigned",
+     "items": 40
+    },
+    {
+     "exam": "행정사",
+     "round": 10,
+     "year": 2022,
+     "subject": "민법총칙",
+     "split": "unassigned",
+     "items": 24
+    },
+    {
+     "exam": "행정사",
+     "round": 10,
+     "year": 2022,
+     "subject": "행정법",
+     "split": "unassigned",
+     "items": 25
+    },
+    {
+     "exam": "변리사",
+     "round": 60,
+     "year": 2023,
+     "subject": "산업재산권법",
+     "split": "unassigned",
+     "items": 39
+    },
+    {
+     "exam": "변리사",
+     "round": 60,
+     "year": 2023,
+     "subject": "민법개론",
+     "split": "unassigned",
+     "items": 40
+    },
+    {
+     "exam": "변리사",
+     "round": 61,
+     "year": 2024,
+     "subject": "산업재산권법",
+     "split": "unassigned",
+     "items": 39
+    },
+    {
+     "exam": "변리사",
+     "round": 61,
+     "year": 2024,
+     "subject": "민법개론",
+     "split": "unassigned",
+     "items": 40
+    },
+    {
+     "exam": "변리사",
+     "round": 63,
+     "year": 2026,
+     "subject": "산업재산권법",
+     "split": "unassigned",
+     "items": 39
+    },
+    {
+     "exam": "변리사",
+     "round": 63,
+     "year": 2026,
+     "subject": "민법개론",
+     "split": "unassigned",
+     "items": 40
+    },
+    {
+     "exam": "감정평가사",
+     "round": 35,
+     "year": 2024,
+     "subject": "민법",
+     "split": "unassigned",
+     "items": 40
+    },
+    {
+     "exam": "감정평가사",
+     "round": 35,
+     "year": 2024,
+     "subject": "감정평가관계법규",
+     "split": "unassigned",
+     "items": 40
+    },
+    {
+     "exam": "세무사",
+     "round": 61,
+     "year": 2024,
+     "subject": "세법학개론",
+     "split": "unassigned",
+     "items": 38
+    },
+    {
+     "exam": "세무사",
+     "round": 61,
+     "year": 2024,
+     "subject": "상법",
+     "split": "unassigned",
+     "items": 39
+    },
+    {
+     "exam": "세무사",
+     "round": 61,
+     "year": 2024,
+     "subject": "민법",
+     "split": "unassigned",
+     "items": 40
+    },
+    {
+     "exam": "세무사",
+     "round": 61,
+     "year": 2024,
+     "subject": "행정소송법",
+     "split": "unassigned",
+     "items": 40
+    }
+   ]
+  }
+ },
+ "excluded": [
+  {
+   "exam": "변호사시험",
+   "round": 4,
+   "file_subject": "public",
+   "q_num": 26,
+   "reason": "지문의 고시 표 머리가 추출에서 빠졌다"
+  },
+  {
+   "exam": "변호사시험",
+   "round": 6,
+   "file_subject": "public",
+   "q_num": 5,
+   "reason": "inline statute paragraph symbol split stem/choices"
+  },
+  {
+   "exam": "변호사시험",
+   "round": 6,
+   "file_subject": "public",
+   "q_num": 8,
+   "reason": "inline statute paragraph symbol split stem/choices"
+  },
+  {
+   "exam": "변호사시험",
+   "round": 6,
+   "file_subject": "public",
+   "q_num": 12,
+   "reason": "inline statute paragraph symbol split stem/choices"
+  },
+  {
+   "exam": "변호사시험",
+   "round": 6,
+   "file_subject": "public",
+   "q_num": 24,
+   "reason": "지문의 별표 표 머리가 추출에서 빠졌다"
+  },
+  {
+   "exam": "변호사시험",
+   "round": 6,
+   "file_subject": "public",
+   "q_num": 31,
+   "reason": "inline statute paragraph symbol split stem/choices"
+  },
+  {
+   "exam": "변호사시험",
+   "round": 9,
+   "file_subject": "criminal",
+   "q_num": 31,
+   "reason": "정답 없음"
+  },
+  {
+   "exam": "공인노무사",
+   "year": 2024,
+   "subject": "노동법(2)",
+   "q_num": 43,
+   "reason": "복수 정답",
+   "gold": [
+    2,
+    4
+   ]
+  },
+  {
+   "exam": "행정사",
+   "year": 2022,
+   "subject": "민법총칙",
+   "q_num": 1,
+   "reason": "복수 정답",
+   "gold": [
+    2,
+    4
+   ]
+  },
+  {
+   "exam": "변리사",
+   "year": 2023,
+   "subject": "산업재산권법",
+   "q_num": 15,
+   "reason": "전항 정답"
+  },
+  {
+   "exam": "변리사",
+   "year": 2024,
+   "subject": "산업재산권법",
+   "q_num": 23,
+   "reason": "복수 정답",
+   "gold": [
+    1,
+    3
+   ]
+  },
+  {
+   "exam": "변리사",
+   "year": 2026,
+   "subject": "산업재산권법",
+   "q_num": 12,
+   "reason": "복수 정답",
+   "gold": [
+    4,
+    5
+   ]
+  },
+  {
+   "exam": "세무사",
+   "year": 2024,
+   "subject": "세법학개론",
+   "q_num": 65,
+   "reason": "2-column multi-line choice layout"
+  },
+  {
+   "exam": "세무사",
+   "year": 2024,
+   "subject": "세법학개론",
+   "q_num": 67,
+   "reason": "2-column multi-line choice layout"
+  },
+  {
+   "exam": "세무사",
+   "year": 2024,
+   "subject": "상법",
+   "q_num": 65,
+   "reason": "전항 정답"
+  }
+ ],
+ "not_bundled": {
+  "bar11-bar13": "moj.go.kr 첨부 내려받기가 쿠키를 요구하는 307 재지정(자동 접근 차단)으로 응답해 우회하지 않고 멈췄다"
+ },
+ "bar_posts": {
+  "1": {
+   "question_url": "https://www.moj.go.kr/bbs/moj/150/568844/artclView.do",
+   "answer_url": "https://www.moj.go.kr/bbs/moj/150/568844/artclView.do"
+  },
+  "2": {
+   "question_url": "https://www.moj.go.kr/bbs/moj/150/568844/artclView.do",
+   "answer_url": "https://www.moj.go.kr/bbs/moj/150/568844/artclView.do"
+  },
+  "3": {
+   "question_url": "https://www.moj.go.kr/bbs/moj/150/568844/artclView.do",
+   "answer_url": "https://www.moj.go.kr/bbs/moj/150/568844/artclView.do"
+  },
+  "4": {
+   "question_url": "https://www.moj.go.kr/bbs/moj/150/568844/artclView.do",
+   "answer_url": "https://www.moj.go.kr/bbs/moj/150/568844/artclView.do"
+  },
+  "5": {
+   "question_url": "https://www.moj.go.kr/bbs/moj/150/568844/artclView.do",
+   "answer_url": "https://www.moj.go.kr/bbs/moj/150/568844/artclView.do"
+  },
+  "6": {
+   "question_url": "https://www.moj.go.kr/bbs/moj/150/568844/artclView.do",
+   "answer_url": "https://www.moj.go.kr/bbs/moj/150/568844/artclView.do"
+  },
+  "7": {
+   "question_url": "https://www.moj.go.kr/bbs/moj/150/568844/artclView.do",
+   "answer_url": "https://www.moj.go.kr/bbs/moj/150/568844/artclView.do"
+  },
+  "8": {
+   "question_url": "https://www.moj.go.kr/bbs/moj/150/568844/artclView.do",
+   "answer_url": "https://www.moj.go.kr/bbs/moj/150/568844/artclView.do"
+  },
+  "9": {
+   "question_url": "https://www.moj.go.kr/bbs/moj/150/568844/artclView.do",
+   "answer_url": "https://www.moj.go.kr/bbs/moj/150/568844/artclView.do"
+  },
+  "10": {
+   "question_url": "https://www.moj.go.kr/bbs/moj/150/568844/artclView.do",
+   "answer_url": "https://www.moj.go.kr/bbs/moj/150/568844/artclView.do"
+  },
+  "15": {
+   "question_url": "https://www.moj.go.kr/bbs/moj/150/602397/artclView.do",
+   "answer_url": "https://www.moj.go.kr/bbs/moj/150/603464/artclView.do"
+  },
+  "14": {
+   "question_url": "https://www.moj.go.kr/bbs/moj/150/591294/artclView.do",
+   "answer_url": "https://www.moj.go.kr/bbs/moj/150/592142/artclView.do"
+  }
+ },
+ "qnet_sources": [
+  {
+   "exam": "공인노무사",
+   "year": 2024,
+   "subject": "노동법(1)",
+   "question_url": "https://www.q-net.or.kr/cst003.do?id=cst00302&gSite=L&gId=05&artlSeq=5213344&boardId=Q004",
+   "answer_url": "https://www.q-net.or.kr/cst003.do?id=cst00302&gSite=L&gId=05&artlSeq=5213671&boardId=Q004",
+   "question_file": "5213344_2209811",
+   "question_file_sha256": "89a98c40821dd3feb8acd4a32c3b6fb1eb788d1485591203230c401f1964b067",
+   "answer_file": "5213671_2210657",
+   "answer_file_sha256": "7424ca402c323427729a0a2beae10b81820e159f729d7acbb4f91c8042d56a1a",
+   "gold_source": "official_answer_image_transcribed"
+  },
+  {
+   "exam": "공인노무사",
+   "year": 2024,
+   "subject": "노동법(2)",
+   "question_url": "https://www.q-net.or.kr/cst003.do?id=cst00302&gSite=L&gId=05&artlSeq=5213344&boardId=Q004",
+   "answer_url": "https://www.q-net.or.kr/cst003.do?id=cst00302&gSite=L&gId=05&artlSeq=5213671&boardId=Q004",
+   "question_file": "5213344_2209811",
+   "question_file_sha256": "89a98c40821dd3feb8acd4a32c3b6fb1eb788d1485591203230c401f1964b067",
+   "answer_file": "5213671_2210657",
+   "answer_file_sha256": "7424ca402c323427729a0a2beae10b81820e159f729d7acbb4f91c8042d56a1a",
+   "gold_source": "official_answer_image_transcribed"
+  },
+  {
+   "exam": "공인노무사",
+   "year": 2024,
+   "subject": "민법",
+   "question_url": "https://www.q-net.or.kr/cst003.do?id=cst00302&gSite=L&gId=05&artlSeq=5213345&boardId=Q004",
+   "answer_url": "https://www.q-net.or.kr/cst003.do?id=cst00302&gSite=L&gId=05&artlSeq=5213671&boardId=Q004",
+   "question_file": "5213345_2209812",
+   "question_file_sha256": "61ceb922e8efdcc6ccba169cbda6da517061a956703aa990a0279bd5af53925c",
+   "answer_file": "5213671_2210657",
+   "answer_file_sha256": "7424ca402c323427729a0a2beae10b81820e159f729d7acbb4f91c8042d56a1a",
+   "gold_source": "official_answer_image_transcribed"
+  },
+  {
+   "exam": "공인노무사",
+   "year": 2024,
+   "subject": "사회보험법",
+   "question_url": "https://www.q-net.or.kr/cst003.do?id=cst00302&gSite=L&gId=05&artlSeq=5213345&boardId=Q004",
+   "answer_url": "https://www.q-net.or.kr/cst003.do?id=cst00302&gSite=L&gId=05&artlSeq=5213671&boardId=Q004",
+   "question_file": "5213345_2209812",
+   "question_file_sha256": "61ceb922e8efdcc6ccba169cbda6da517061a956703aa990a0279bd5af53925c",
+   "answer_file": "5213671_2210657",
+   "answer_file_sha256": "7424ca402c323427729a0a2beae10b81820e159f729d7acbb4f91c8042d56a1a",
+   "gold_source": "official_answer_image_transcribed"
+  },
+  {
+   "exam": "행정사",
+   "year": 2022,
+   "subject": "민법총칙",
+   "question_url": "https://www.q-net.or.kr/cst003.do?id=cst00302&gSite=L&gId=31&artlSeq=5210221&boardId=Q004",
+   "answer_url": "https://www.q-net.or.kr/cst003.do?id=cst00302&gSite=L&gId=31&artlSeq=5210559&boardId=Q004",
+   "question_file": "5210221_2203015",
+   "question_file_sha256": "79520b1f90bb3f01e6f641d511c5cbeeeddaf34267eb6a7f3cda5718029f4f00",
+   "answer_file": "5210559_2203660",
+   "answer_file_sha256": "b0bfd8c792e54b34264cb6fc9bcb706ebceb401561b0bb50b3e3278963acdafe",
+   "gold_source": "official_answer_image_transcribed"
+  },
+  {
+   "exam": "행정사",
+   "year": 2022,
+   "subject": "행정법",
+   "question_url": "https://www.q-net.or.kr/cst003.do?id=cst00302&gSite=L&gId=31&artlSeq=5210221&boardId=Q004",
+   "answer_url": "https://www.q-net.or.kr/cst003.do?id=cst00302&gSite=L&gId=31&artlSeq=5210559&boardId=Q004",
+   "question_file": "5210221_2203015",
+   "question_file_sha256": "79520b1f90bb3f01e6f641d511c5cbeeeddaf34267eb6a7f3cda5718029f4f00",
+   "answer_file": "5210559_2203660",
+   "answer_file_sha256": "b0bfd8c792e54b34264cb6fc9bcb706ebceb401561b0bb50b3e3278963acdafe",
+   "gold_source": "official_answer_image_transcribed"
+  },
+  {
+   "exam": "변리사",
+   "year": 2023,
+   "subject": "산업재산권법",
+   "question_url": "https://www.q-net.or.kr/cst003.do?id=cst00302&gSite=L&gId=51&artlSeq=5211681&boardId=Q004",
+   "answer_url": "https://www.q-net.or.kr/cst003.do?id=cst00302&gSite=L&gId=51&artlSeq=5212492&boardId=Q004",
+   "question_file": "5211681_2206403",
+   "question_file_sha256": "3e6de9a9d0336f7ab29d9f8b55b85ba007b727a38831f198c8764fea8ac9244d",
+   "answer_file": "5212492_2208395",
+   "answer_file_sha256": "8a12369fb6049bd04b82c2af1634fa64644f89a69d0dae4dd4700ccd46b2073c",
+   "gold_source": "official_answer_image_transcribed"
+  },
+  {
+   "exam": "변리사",
+   "year": 2023,
+   "subject": "민법개론",
+   "question_url": "https://www.q-net.or.kr/cst003.do?id=cst00302&gSite=L&gId=51&artlSeq=5211681&boardId=Q004",
+   "answer_url": "https://www.q-net.or.kr/cst003.do?id=cst00302&gSite=L&gId=51&artlSeq=5212492&boardId=Q004",
+   "question_file": "5211681_2206404",
+   "question_file_sha256": "61c7e71c47ca45800f3955844467dd9269e4ea9a9bee2a55051bb62595a8eeb0",
+   "answer_file": "5212492_2208395",
+   "answer_file_sha256": "8a12369fb6049bd04b82c2af1634fa64644f89a69d0dae4dd4700ccd46b2073c",
+   "gold_source": "official_answer_image_transcribed"
+  },
+  {
+   "exam": "변리사",
+   "year": 2024,
+   "subject": "산업재산권법",
+   "question_url": "https://www.q-net.or.kr/cst003.do?id=cst00302&gSite=L&gId=51&artlSeq=5212943&boardId=Q004",
+   "answer_url": "https://www.q-net.or.kr/cst003.do?id=cst00302&gSite=L&gId=51&artlSeq=5213207&boardId=Q004",
+   "question_file": "5212943_2209252",
+   "question_file_sha256": "04e0c296d39d49aa5e6da2647b2f4b8ec4b13f689d05b4c14dd97381e5d6779e",
+   "answer_file": "5213207_2209463",
+   "answer_file_sha256": "877c14c7fb001a7c99d7611a1e6ff006ce6f929453238cd1559b58358330ab6e",
+   "gold_source": "official_answer_image_transcribed"
+  },
+  {
+   "exam": "변리사",
+   "year": 2024,
+   "subject": "민법개론",
+   "question_url": "https://www.q-net.or.kr/cst003.do?id=cst00302&gSite=L&gId=51&artlSeq=5212943&boardId=Q004",
+   "answer_url": "https://www.q-net.or.kr/cst003.do?id=cst00302&gSite=L&gId=51&artlSeq=5213207&boardId=Q004",
+   "question_file": "5212943_2209253",
+   "question_file_sha256": "268e91dfc26f46920948eeefbe0bcf2c49e8a6225a90f1a91b6a1afa1ec1d85e",
+   "answer_file": "5213207_2209463",
+   "answer_file_sha256": "877c14c7fb001a7c99d7611a1e6ff006ce6f929453238cd1559b58358330ab6e",
+   "gold_source": "official_answer_image_transcribed"
+  },
+  {
+   "exam": "변리사",
+   "year": 2026,
+   "subject": "산업재산권법",
+   "question_url": "https://www.q-net.or.kr/cst003.do?id=cst00302&gSite=L&gId=51&artlSeq=5255124&boardId=Q004",
+   "answer_url": "https://www.q-net.or.kr/cst003.do?id=cst00302&gSite=L&gId=51&artlSeq=5263533&boardId=Q004",
+   "question_file": "5255124_2251015",
+   "question_file_sha256": "96f14627d36f1e06809bef94eaac7d873fd5a1af90a14330e935cf7023ee9177",
+   "answer_file": "5263533_2257249",
+   "answer_file_sha256": "128cc5a9be683fe6ab5cf6b710332eb70e5a06621f3cbac4927dd8ff5a72e011",
+   "gold_source": "official_answer_image_transcribed"
+  },
+  {
+   "exam": "변리사",
+   "year": 2026,
+   "subject": "민법개론",
+   "question_url": "https://www.q-net.or.kr/cst003.do?id=cst00302&gSite=L&gId=51&artlSeq=5255124&boardId=Q004",
+   "answer_url": "https://www.q-net.or.kr/cst003.do?id=cst00302&gSite=L&gId=51&artlSeq=5263533&boardId=Q004",
+   "question_file": "5255124_2251015",
+   "question_file_sha256": "96f14627d36f1e06809bef94eaac7d873fd5a1af90a14330e935cf7023ee9177",
+   "answer_file": "5263533_2257249",
+   "answer_file_sha256": "128cc5a9be683fe6ab5cf6b710332eb70e5a06621f3cbac4927dd8ff5a72e011",
+   "gold_source": "official_answer_image_transcribed"
+  },
+  {
+   "exam": "감정평가사",
+   "year": 2024,
+   "subject": "민법",
+   "question_url": "https://www.q-net.or.kr/cst003.do?id=cst00302&gSite=L&gId=60&artlSeq=5213229&boardId=Q004",
+   "answer_url": "https://www.q-net.or.kr/cst003.do?id=cst00302&gSite=L&gId=60&artlSeq=5213371&boardId=Q004",
+   "question_file": "5213229_2209547",
+   "question_file_sha256": "d7d189a3d34a97a96e13452c35344bfad5dadf048e46faabe6a24ca843196f80",
+   "answer_file": "5213371_2209866",
+   "answer_file_sha256": "9097d7720f88191870c73cc5b1e7cfbe94bcbe85a74a9ee0a84c2c33d22e4f97",
+   "gold_source": "official_answer_image_transcribed"
+  },
+  {
+   "exam": "감정평가사",
+   "year": 2024,
+   "subject": "감정평가관계법규",
+   "question_url": "https://www.q-net.or.kr/cst003.do?id=cst00302&gSite=L&gId=60&artlSeq=5213229&boardId=Q004",
+   "answer_url": "https://www.q-net.or.kr/cst003.do?id=cst00302&gSite=L&gId=60&artlSeq=5213371&boardId=Q004",
+   "question_file": "5213229_2209548",
+   "question_file_sha256": "f8d1d74d255b9ecb103ebd08a7cb648db56c10595850c68b91fef4f38c088e1a",
+   "answer_file": "5213371_2209866",
+   "answer_file_sha256": "9097d7720f88191870c73cc5b1e7cfbe94bcbe85a74a9ee0a84c2c33d22e4f97",
+   "gold_source": "official_answer_image_transcribed"
+  },
+  {
+   "exam": "세무사",
+   "year": 2024,
+   "subject": "세법학개론",
+   "question_url": "https://www.q-net.or.kr/cst003.do?id=cst00302&gSite=L&gId=22&artlSeq=5213275&boardId=Q004",
+   "answer_url": "https://www.q-net.or.kr/cst003.do?id=cst00302&gSite=L&gId=22&artlSeq=5213673&boardId=Q004",
+   "question_file": "5213275_2209688",
+   "question_file_sha256": "847b6b3235201b78a8269238e8a1c5fd602989215e1d636d3167794ebe7cf924",
+   "answer_file": "5213673_2210660",
+   "answer_file_sha256": "57e1b9ac69167f7a2562fd0156641d404973b1e2176f885a80c6e66904096b9a",
+   "gold_source": "official_answer_image_transcribed"
+  },
+  {
+   "exam": "세무사",
+   "year": 2024,
+   "subject": "상법",
+   "question_url": "https://www.q-net.or.kr/cst003.do?id=cst00302&gSite=L&gId=22&artlSeq=5213275&boardId=Q004",
+   "answer_url": "https://www.q-net.or.kr/cst003.do?id=cst00302&gSite=L&gId=22&artlSeq=5213673&boardId=Q004",
+   "question_file": "5213275_2209688",
+   "question_file_sha256": "847b6b3235201b78a8269238e8a1c5fd602989215e1d636d3167794ebe7cf924",
+   "answer_file": "5213673_2210660",
+   "answer_file_sha256": "57e1b9ac69167f7a2562fd0156641d404973b1e2176f885a80c6e66904096b9a",
+   "gold_source": "official_answer_image_transcribed"
+  },
+  {
+   "exam": "세무사",
+   "year": 2024,
+   "subject": "민법",
+   "question_url": "https://www.q-net.or.kr/cst003.do?id=cst00302&gSite=L&gId=22&artlSeq=5213275&boardId=Q004",
+   "answer_url": "https://www.q-net.or.kr/cst003.do?id=cst00302&gSite=L&gId=22&artlSeq=5213673&boardId=Q004",
+   "question_file": "5213275_2209688",
+   "question_file_sha256": "847b6b3235201b78a8269238e8a1c5fd602989215e1d636d3167794ebe7cf924",
+   "answer_file": "5213673_2210660",
+   "answer_file_sha256": "57e1b9ac69167f7a2562fd0156641d404973b1e2176f885a80c6e66904096b9a",
+   "gold_source": "official_answer_image_transcribed"
+  },
+  {
+   "exam": "세무사",
+   "year": 2024,
+   "subject": "행정소송법",
+   "question_url": "https://www.q-net.or.kr/cst003.do?id=cst00302&gSite=L&gId=22&artlSeq=5213275&boardId=Q004",
+   "answer_url": "https://www.q-net.or.kr/cst003.do?id=cst00302&gSite=L&gId=22&artlSeq=5213673&boardId=Q004",
+   "question_file": "5213275_2209688",
+   "question_file_sha256": "847b6b3235201b78a8269238e8a1c5fd602989215e1d636d3167794ebe7cf924",
+   "answer_file": "5213673_2210660",
+   "answer_file_sha256": "57e1b9ac69167f7a2562fd0156641d404973b1e2176f885a80c6e66904096b9a",
+   "gold_source": "official_answer_image_transcribed"
+  }
+ ]
+}

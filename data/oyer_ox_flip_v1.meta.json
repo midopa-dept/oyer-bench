@@ -1,0 +1,95 @@
+{
+ "version": "1.0.0",
+ "law_as_of": "2026-12-29",
+ "n": 414,
+ "gold": {
+  "O": 207,
+  "X": 207
+ },
+ "category": {
+  "application_exclusion": {
+   "O": 24,
+   "X": 24
+  },
+  "duty_discretion": {
+   "O": 48,
+   "X": 48
+  },
+  "effect_direction": {
+   "O": 41,
+   "X": 41
+  },
+  "period_number": {
+   "O": 40,
+   "X": 40
+  },
+  "presumption_deeming": {
+   "O": 32,
+   "X": 32
+  },
+  "requirement_polarity": {
+   "O": 22,
+   "X": 22
+  }
+ },
+ "law": {
+  "국가배상법": 15,
+  "대한민국헌법": 38,
+  "민법": 81,
+  "민사소송법": 46,
+  "상법": 80,
+  "행정소송법": 27,
+  "행정절차법": 38,
+  "형법": 37,
+  "형사소송법": 52
+ },
+ "rule": {
+  "apply_to_excluded": 12,
+  "arise_to_lapse": 12,
+  "bad_to_good_faith": 2,
+  "deem_to_presume": 20,
+  "deem_to_presume_2": 12,
+  "discretion_to_duty": 48,
+  "duty_to_discretion": 48,
+  "effective_to_ineffective": 20,
+  "excluded_to_apply": 12,
+  "good_to_bad_faith": 2,
+  "ineffective_to_effective": 20,
+  "lapse_to_arise": 12,
+  "mutatis_to_excluded": 24,
+  "number_step": 80,
+  "opposable_to_unopposable": 6,
+  "presume_to_deem": 32,
+  "prospective_to_retroactive": 2,
+  "unopposable_to_opposable": 6,
+  "void_to_voidable": 2,
+  "voidable_to_void": 2,
+  "with_to_without_consent": 14,
+  "with_to_without_negligence": 6,
+  "without_to_with_consent": 14,
+  "without_to_with_negligence": 6
+ },
+ "difficulty": {
+  "easy": 179,
+  "hard": 38,
+  "medium": 197
+ },
+ "source": {
+  "law.go.kr/law": 360,
+  "legacy/base/law": 54
+ },
+ "surface_phrase_baseline": 0.5314,
+ "pipeline": {
+  "sentences": 10260,
+  "usable": 4675,
+  "number_in_same_article": 10,
+  "manual_exclude": 3,
+  "candidates": 2897
+ },
+ "manual_exclude": {
+  "상법 제332조 without_to_with_consent": "바꾸면 같은 조 제2항(승낙을 얻은 명의주식인수인의 연대책임)과 겹쳐 참으로 읽힐 수 있다",
+  "상법 제723조 without_to_with_consent": "동의를 얻은 경우에도 보험자의 보상책임은 물론해석으로 인정되어 X 라고 단정할 수 없다",
+  "상법 제933조 without_to_with_consent": "'동의를 얻어 불법으로 탈취'가 되어 문장 자체가 모순이다"
+ },
+ "sha256": "41e9119e811ac9e837cdcc7ec1a9e51d4e18c9be3673536b6cc32c96b513cc70"
+}
