@@ -17,8 +17,8 @@ PAGES = (
      "Article 4 of the [manifesto](MANIFESTO.en.md)"),
 )
 MANIFESTOS = (
-    ("MANIFESTO.md", 3300, "a59d3211c63ef0b33a9c86ae672241af2f086f80faf55c786190490da8b9e530"),
-    ("MANIFESTO.en.md", 2949, "be3f286568ca975096a0bec5494a38e197dc95f1a5a4f44613f01329cd24082e"),
+    ("MANIFESTO.md", 3442, "dc47c26a7f89d967e041b9d37b86c08883cf5e1b8afd54f155053a682b19bf04"),
+    ("MANIFESTO.en.md", 3074, "cf46f15fc97d9cdc89ba10f1b714abffc47008411f0eec7f46200e696c601fb7"),
 )
 URLS = ("https://github.com/midopa-dept/oyer-lex", "https://github.com/midopa-dept/oyer-harness",
         "https://github.com/midopa-dept/oyer-bench", "https://huggingface.co/midopa-dept")
@@ -51,6 +51,17 @@ class Readme(unittest.TestCase):
                 self.assertEqual(body.count(article), 1)
                 for word in ("1,637", "150", "682", "2,280", "4,749", "oyer_ox_flip_v1.jsonl", "414", "scorer.py"):
                     self.assertIn(word, body)
+
+    def test_known_limits_are_disclosed(self):
+        """O/X v2 is closed-book, and both Bar Exam slices were already used in harness development."""
+        for name, terms in (
+            ("README.md", ("원문 없이 푸는 문항(closed-book)", "2,280/2,280", "한 순위표에 섞지 마세요", "일곱 번", "v0.3의 첫 실행뿐")),
+            ("README.en.md", ("closed-book", "2,280/2,280", "same leaderboard", "seven development runs", "only the first v0.3 run was blind")),
+        ):
+            text = (ROOT / name).read_text(encoding="utf-8")
+            for term in terms:
+                with self.subTest(page=name, term=term):
+                    self.assertIn(term, text)
 
     def test_related_repositories(self):
         for name, _, related, notes, *_ in PAGES:

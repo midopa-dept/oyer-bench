@@ -10,16 +10,16 @@
 
 ## 포털별 결과
 
-| 포털 | 과목(과제 범위) | 선지 수 | 파일 | 판정 |
+| 포털 | 과목(조사 범위) | 선지 수 | 파일 | 판정 |
 |---|---|---|---|---|
-| 인사혁신처 `gosi.kr` | 5·7·9급 행정법총론, 헌법, 민법총칙, 형법, 형사소송법 | 4지(과제 명세. 공고 원문으로는 확인 못 함) | ZIP(HWP), ZIP(PDF) | `PARSER_ONLY_NO_REDIST` |
+| 인사혁신처 `gosi.kr` | 5·7·9급 행정법총론, 헌법, 민법총칙, 형법, 형사소송법 | 4지(확인 전 가정. 공고 원문으로는 확인 못 함) | ZIP(HWP), ZIP(PDF) | `PARSER_ONLY_NO_REDIST` |
 | 대법원 `exam.scourt.go.kr` | 법원행시, 법무사, 법원직 9급 | 2026년 법원행시 1차 헌법 PDF는 4지. 다른 시험은 확인 못 함. 파서에서 `--choices`로 준다 | 법원행시: PDF·HWP(ZIP). 2026년 법원직 9급·법무사 1차 게시물: HWP | `UNVERIFIED_PARSER_ONLY` |
-| 산업인력공단 `q-net.or.kr` 변리사 | 1차 산업재산권법, 민법개론 등 | 5지(과제 명세) | ZIP | `KOGL_TYPE1_VERIFIED` (2014년 자료부터) |
+| 산업인력공단 `q-net.or.kr` 변리사 | 1차 산업재산권법, 민법개론 등 | 5지(확인 전 가정) | ZIP | `KOGL_TYPE1_VERIFIED` (2014년 자료부터) |
 | 산업인력공단 `q-net.or.kr` 공인노무사 | 1차 노동법, 민법 등 | 5지(2024년 1교시 PDF에서 확인) | PDF | 2021, 2023, 2024년 게시물만 `KOGL_TYPE1_VERIFIED`. 나머지 연도는 `UNVERIFIED_PARSER_ONLY` |
 | 산업인력공단 `q-net.or.kr` 행정사 | 1차 민법총칙, 행정법, 행정학개론 | 5지(2022년 1교시 PDF에서 확인) | PDF | 2022년 문제지만 `KOGL_TYPE1_VERIFIED`. 나머지 연도는 `UNVERIFIED_PARSER_ONLY` |
 | 법무부 `moj.go.kr` | 변호사시험 1–15회 공법, 민사법, 형사법 | 5지(하네스가 읽은 문항에서 확인) | HWP, ZIP | `KOGL_TYPE1_VERIFIED` |
 
-과제 명세의 두 등급에 `UNVERIFIED_PARSER_ONLY`를 더했다. 금지 안내를 본 곳과 표시를 찾지 못한 곳은 다음에 할 일이 다르기 때문이다. 두 등급 모두 공개 묶음에 넣을 수 없다.
+확인 전 가정에서는 등급이 둘이었고, 여기에 `UNVERIFIED_PARSER_ONLY`를 더했다. 금지 안내를 본 곳과 표시를 찾지 못한 곳은 다음에 할 일이 다르기 때문이다. 두 등급 모두 공개 묶음에 넣을 수 없다.
 
 ## 근거
 

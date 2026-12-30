@@ -71,6 +71,13 @@ This track ships parsers only. We checked three 2026 papers covering Grade 7 adm
 
 The set covers 1,280 questions from 22 statutes, 881 from Supreme Court decisions and 119 from Constitutional Court decisions. There are 1,140 questions for each answer. Choosing the most frequent answer for each edited phrase scores 50.0% both before and after removing whitespace. See the [O/X report](REPORT_OX_V2.md) for details.
 
+**This is a closed-book set.** Each question names an article or case number. With access to the source database, a program without a language model scores 2,280/2,280 by checking whether the statement appears in that article or holding, ignoring spaces and middle dots.
+
+- To test what a model remembers, give it only `question`, without search or source text.
+- To test retrieval, report what the model was shown and how, and do not hand it the exact source sentence.
+- Do not read a score obtained with the source text as legal reasoning, or put it on the same leaderboard as closed-book scores.
+- The 50.0% baseline looks only at the edited phrase. Clues left in the surrounding text are not controlled.
+
 ## Usage
 
 On macOS, use `python3` in place of `python` below. Scoring uses only the Python standard library.
@@ -163,6 +170,7 @@ Article 4 of the [manifesto](MANIFESTO.en.md) refers to the AGPL code in `oyer-l
 ## Notes and Limitations
 
 - Tune prompts and settings on `train_dev`. Reserve round 14 (`blind_test`) for evaluation once settings are fixed. Models may already have seen public exam questions.
+- Development of `oyer-harness` has already used both rounds. The 60 round 5 questions in `train_dev` were held out only from adapter training, and seven development runs used them to compare builds. On round 14, only the first v0.3 run was blind. We built v0.4 after seeing that score and measured again. `blind_test` is a file name. It does not mean that every `oyer-harness` score was blind.
 - Bar Exam rounds 11 to 13 required cookies for downloads and are absent. Round 6 public law questions 5, 8, 12 and 31 were excluded because extraction confused paragraph numbers with answer choices.
 - The Q-Net glyph check measured consistency only. A second reader did not independently transcribe the keys. Line breaks in PDFs can split words.
 - Only Bar Exam rounds with verified exam dates have `law_as_of`. Answers reflect the law at exam time.

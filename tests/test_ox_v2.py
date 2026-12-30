@@ -153,6 +153,27 @@ class TestOXv2(unittest.TestCase):
         self.assertEqual((len(self.laws), same_source, same_spacing),
                          (1280, 152, 1242) if self.public_archive else (1280, 1280, 1280))
 
+    def test_source_lookup_answers_every_item(self):
+        """Why v2 is closed-book: no language model is needed once the named source can be opened.
+        The lookup reads only the source named in the question, never the edit fields."""
+        strip = lambda s: re.sub(r"[\sㆍ·]", "", s or "")  # noqa: E731
+        right = 0
+        for i in self.rows:
+            if i["source_type"] == "statute":
+                self.assertIn(i["law_name"], i["question"])
+                self.assertIn(i["article"], i["question"])
+                texts = self.archive.execute("""SELECT body FROM statute_versions JOIN statutes USING(statute_id)
+                    WHERE name=? AND article=? AND effective_from<='2026-12-29'
+                    AND (effective_to IS NULL OR effective_to>'2026-12-29')""", (i["law_name"], i["article"])).fetchall()
+            else:
+                self.assertIn(i["case_no"], i["question"])
+                texts = self.archive.execute("SELECT holdings FROM decisions WHERE court=? AND case_no=? AND decision_date=?",
+                                             (i["court"], i["case_no"], i["decided_on"])).fetchall()
+            self.assertTrue(texts, i["id"])
+            found = any(strip(i["statement"]) in strip(t) for t, in texts)
+            right += ("O" if found else "X") == i["gold"]
+        self.assertEqual((right, len(self.rows)), (2280, 2280))
+
     def indexed_holding(self, item):
         key = item["court"], item["case_no"], item["decided_on"]
         rows = self.search.execute("""SELECT u.id, u.holding FROM issue_units u

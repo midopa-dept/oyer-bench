@@ -1,10 +1,10 @@
 # 이용 조건
 
-이 저장소는 세 가지 조건이 섞여 있다. 파일마다 다르다.
+`oyer-bench`에는 세 가지 조건이 섞여 있다. 파일마다 다르다. 코드는 GitHub 저장소에만 있고 Hugging Face 데이터셋에는 없다.
 
 | 대상 | 조건 |
 |---|---|
-| 코드(`*.py`) | MIT. [LICENSE](LICENSE) |
+| 코드 저장소 [`midopa-dept/oyer-bench`](https://github.com/midopa-dept/oyer-bench)의 코드(`*.py`) | MIT. [LICENSE](LICENSE) |
 | `data/oyer_ox_flip_v1.*`, `data/oyer_ox_v2.*`(이 프로젝트가 만든 O/X 문항) | CC BY 4.0 |
 | `data/bar_kogl_*.jsonl`, `data/qnet_kogl_exams_v1.jsonl`(국가시험 기출) | 공공누리 제1유형: 출처표시 |
 | `data/oyer_ox_v2.jsonl`의 판례 592문항이 거쳐 온 `legalize-kr/precedent-kr`의 저장소 구조·메타데이터 | MIT([고지](#판례-메타데이터-legalize-krprecedent-kr-mit)) |
@@ -79,7 +79,7 @@ SOFTWARE.
 | 14회 | 위 `source_url` | <https://www.moj.go.kr/bbs/moj/150/591292/artclView.do>(정답가안) |
 | 15회 | 위 `source_url` | <https://www.moj.go.kr/bbs/moj/150/602396/artclView.do>(정답가안) |
 
-14회와 15회의 `answer_url` 게시물에는 첨부가 없다. 확정 정답이 정답가안과 같다고 알리는 글이다. 9회는 통합 게시물의 확정 정답을 쓴다(형사법 31번 정답 없음, 묶음에서 제외).
+14회와 15회의 `answer_url` 게시물에는 첨부가 없다. 확정 정답이 정답가안과 같다고 알리는 글이다. 9회는 통합 게시물의 확정 정답을 쓴다(형사법 31번 정답 없음, 묶음에서 제외). 9회 정답만 따로 올린 게시물(519521)에는 공공누리 제4유형이 표시되어 있어 근거로 삼지 않았고, 제1유형으로 개방한 통합 게시물(568844)을 근거로 한다.
 
 11–13회는 넣지 않았다. `moj.go.kr`의 첨부 내려받기가 쿠키를 요구하는 307(cookie wall)로 응답했고 우회하지 않았다.
 

@@ -516,7 +516,7 @@ def main(argv=None):
     args = ap.parse_args(argv)
     deck = args.cards_out
     if deck and (deck.resolve().is_relative_to(ROOT) or deck.is_symlink()):
-        raise ValueError("Private deck must stay outside public staging")
+        raise ValueError("Private deck must stay outside this repository")
     items, meta = build(args.db, args.index)
     files = {OUT: dump(items), OUT.with_suffix(".meta.json"): json.dumps(
         meta, sort_keys=True, ensure_ascii=False, indent=2) + "\n"}
